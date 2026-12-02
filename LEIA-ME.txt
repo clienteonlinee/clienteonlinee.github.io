@@ -1,0 +1,43 @@
+PRIME ASSESSORIA CONTÁBIL LTDA — SITE INSTITUCIONAL
+
+ARQUIVOS DO SITE
+- index.html — página inicial
+- sobre.html — apresentação e identificação empresarial
+- servicos.html — detalhamento das quatro atividades do cadastro
+- contato.html — dados empresariais e telefone cadastral
+- privacidade.html — política de privacidade
+- termos.html — termos de uso
+- style.css — identidade visual e layout responsivo
+
+COMO VISUALIZAR
+1. Extraia o ZIP.
+2. Abra a pasta extraída.
+3. Abra index.html no navegador.
+4. Para publicar no GitHub Pages, envie todos os arquivos para a raiz do repositório, mantendo os nomes.
+
+DADOS EXTRAÍDOS DO COMPROVANTE CNPJ FORNECIDO
+Razão social: PRIME ASSESSORIA CONTABIL LTDA
+CNPJ: 41.679.653/0001-26
+Situação cadastral: ATIVA
+Data de abertura/constituição: 23/04/2021
+Porte: EPP
+Natureza jurídica: 206-2 — Sociedade Empresária Limitada
+Atividade principal: 69.20-6-01 — Atividades de contabilidade
+Atividades secundárias:
+69.20-6-02 — Atividades de consultoria e auditoria contábil e tributária
+70.20-4-00 — Atividades de consultoria em gestão empresarial, exceto consultoria técnica específica
+82.11-3-00 — Serviços combinados de escritório e apoio administrativo
+Endereço: Rua Caldas Novas, nº 50, Conj. 85, Cond. Beta Trade, Bethaville I, Barueri – SP, CEP 06404-301, Brasil
+Telefone cadastral: (81) 3019-8080
+
+REGRAS APLICADAS NESTA VERSÃO
+- Não há campos em branco para preenchimento posterior.
+- Não há formulários de contato.
+- Não há links externos nem redirecionamentos para WhatsApp, telefone, redes sociais ou outros sites.
+- O único telefone exibido é o telefone constante no comprovante oficial: (81) 3019-8080.
+- A navegação entre páginas é feita apenas por links internos do próprio site.
+- Os serviços são descritos com base nos quatro CNAEs do comprovante.
+- O site informa que, conforme declaração da empresa, ela é responsável pelos serviços que oferece e presta e não depende de outra empresa ou parceria comercial para entregá-los.
+
+OBSERVAÇÃO IMPORTANTE SOBRE CONFORMIDADE
+O comprovante de CNPJ comprova inscrição e situação cadastral, mas não comprova por si só registros profissionais, habilitações técnicas, certificações, licenças adicionais ou a execução efetiva de cada serviço. A empresa deve confirmar que todo conteúdo publicado corresponde à sua operação real e manter disponíveis os documentos que comprovem eventuais habilitações exigidas. A publicação do site não garante aprovação na verificação do Google Ads, cuja decisão depende da análise do Google e das informações/documentos enviados na própria verificação.
